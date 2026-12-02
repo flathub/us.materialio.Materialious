@@ -23,14 +23,14 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://github.com/Materialious/Materialious/releases/download/1.19.2/Materialious-linux-x64.zip
-        sha256: 0d9a2ad4ef35c34f53c5bb978afdae88a8b278c9d5cd9371b5d25fbeff10a0fd
+        url: https://github.com/Materialious/Materialious/releases/download/1.19.3/Materialious-linux-x64.zip
+        sha256: 975680ef13049d42c27bcbe61272cb67a5e02ea289d66b1d3f2d832a66b9259e
         dest-filename: Materialious.zip
       - type: file
         only-arches:
           - aarch64
-        url: https://github.com/Materialious/Materialious/releases/download/1.19.2/Materialious-linux-arm64.zip
-        sha256: bb0c433c90b69210a1d38905b8644b111727e9fac2ef2167953a225cbe234f95
+        url: https://github.com/Materialious/Materialious/releases/download/1.19.3/Materialious-linux-arm64.zip
+        sha256: 883168f254060beea4d151ffecfa206e1d8511c9cd255ddcaf7271f45e6e40ec
         dest-filename: Materialious.zip
       # Icon
       - type: file
@@ -45,8 +45,8 @@ modules:
         sha256: e95067d9342a2268106d3f7a238d9f377615dd2ef19d4388d37c093b838ad116
         dest-filename: us.materialio.Materialious.desktop
       - type: file
-        url: https://raw.githubusercontent.com/Materialious/Materialious/1.19.2/materialious/electron/materialious.metainfo.xml
-        sha256: 20bf48c25bd52063cfd03dcd3c04027c493295ca0eea7944913a7493a7ce5f81
+        url: https://raw.githubusercontent.com/Materialious/Materialious/1.19.3/materialious/electron/materialious.metainfo.xml
+        sha256: 47c959201246430de07c18996a0bf9456690673080ba68413d8f6667323bbb92
         dest-filename: us.materialio.Materialious.metainfo.xml
     build-commands:
       # Bundle app
